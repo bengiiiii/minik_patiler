@@ -30,3 +30,26 @@ class Hayvan:
     
     def __str__(self):
         return f"{self.__ad} | {self.__tur} | {self.__cins} | {self.__renk} | {self.__yas} yaş | Sahip {self.__sahip_adi}"
+    
+
+class Kedi(Hayvan):
+    def __init__(self, ad, cins, renk, yas, sahip_adi):
+        super().__init__(ad, "kedi", cins, renk, yas, sahip_adi)
+
+    def ses_cikar(self):
+        return "meoww!"
+    
+class Kopek(Hayvan):
+    def __init__(self, ad, cins, renk, yas, sahip_adi):
+        super().__init__(ad,"kopek", cins, renk, yas, sahip_adi)    
+
+    def ses_cikar(self):
+        return "hav havv!"    
+    
+class Tavsan(Hayvan):
+    def __init__(self, ad, cins, renk, yas, sahip_adi):
+        super().__init__(ad, "tavsan", cins, renk, yas, sahip_adi)    
+
+    def ses_cikar(self):
+        return "...🥕"    
+
