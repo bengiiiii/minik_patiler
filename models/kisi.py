@@ -35,6 +35,9 @@ class HayvanSahibi(Kisi):
     def get_hayvan_dostu(self):
         return self.__hayvan_dostu
     
+    def hayvan_ekle(self,hayvan):
+        self.__hayvan_dostu.append(hayvan)
+    
     def __str__(self):
         return  f"{super().__str__()} | {self.__adres}"
 
@@ -53,4 +56,7 @@ class Veteriner(Kisi):
     def __str__(self):
         return f"{super().__str__()} | Uzmanlık: {self.__uzmanlik}"
     
+# super().__str__() once kalitildigi sinifin (Kisi) str metodunu cagiriyor
+# mesela "ayse | 30 | kadin | 5551234567" geliyor
+# sonra üstüne kendi ekstra bilgisini ekliyor, tıpkı super().__init__() gibi tekrar yazmıyoruz
     

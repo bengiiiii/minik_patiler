@@ -1,4 +1,4 @@
-from models.hayvan import Hayvan , Kedi, Kopek, Tavsan
+from models.hayvan import Hayvan, Kedi, Kopek, Tavsan
 
 #testlerimde kullanabilmem icin bir hazir kedi bilgilerii
 hera = Hayvan("hera", "kedi", "sarman", "gri", 3, "bengi")
