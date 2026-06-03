@@ -44,7 +44,7 @@ class Kopek(Hayvan):
         super().__init__(ad,"kopek", cins, renk, yas, sahip_adi)    
 
     def ses_cikar(self):
-        return "hav havv!"    
+        return "hav havv!"  
     
 class Tavsan(Hayvan):
     def __init__(self, ad, cins, renk, yas, sahip_adi):
@@ -52,4 +52,3 @@ class Tavsan(Hayvan):
 
     def ses_cikar(self):
         return "...🥕"    
-
