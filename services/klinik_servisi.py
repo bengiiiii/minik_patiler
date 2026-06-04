@@ -26,7 +26,11 @@ class Randevu:
         return self.__sebep
     
     def __str__(self):
-        return f"{self.__sahip} | {self.__hayvan} | {self.__veteriner} | {self.__tarih} | {self.__sebep}"
+        return (f"Randevu | Sahip: {self.__sahip.get_ad()} | "
+                f"Hayvan: {self.__hayvan.get_ad()} | "
+                f"Veteriner: {self.__veteriner.get_ad()} | "
+                f"Tarih: {self.__tarih} | "
+                f"Sebep: {self.__sebep}")
     
 class KlinikServisi:
     def __init__(self):
